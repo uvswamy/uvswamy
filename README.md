@@ -56,6 +56,3 @@
   <img title="Java" src="https://skillicons.dev/icons?i=java&theme=light" />
 </div>
 
-### :fire: My Stats :
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ultra-hash)](https://git.io/streak-stats)
-![ultra-hash's github stats](https://github-readme-stats.vercel.app/api?username=ultra-hash&theme=dark)
