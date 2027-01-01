@@ -5,10 +5,10 @@
     <a href="https://www.linkedin.com/in/veerabhadra-swamy-uppu/">
       <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
     </a>
-    <a href="https://www.youtube.com/@ultrahash">
+    <a href="https://www.youtube.com/@uvswamydev">
       <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
     </a>
-    <a href="https://www.ultrahash.in">
+    <a href="https://www.uvswamy.in">
       <img src="https://img.shields.io/badge/Personal%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="personal Badge"/>
     </a>
   </div>
@@ -26,7 +26,7 @@
 - Focused on gaining a diverse skill set across technologies and industries.
 - I have a proven track record in MERN stack development and hands-on full-stack project experience.
 - While I'm not actively seeking opportunities at the moment, I continue to strengthen my expertise in both support engineering and full-stack development.
-- In my free time, I solve chess puzzles, loves riding bike, and trying to make a habbit of reading books.
+- In my free time, I solve chess puzzles, loves riding bike, and trying to make a habit of reading books.
   - Reading Articles related to Technology, News, any interesting titles.. etc
   - Reading Books - The Full Stack developer, Rich Dad Poor Dad, Deep Work.
   - Watching Anime - Naruto, One Piece, Jujutsu Kaizen, Demon Slayer etc
